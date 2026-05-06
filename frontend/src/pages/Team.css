@@ -1,0 +1,29 @@
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+
+.team-card {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 20px;
+  display: flex; align-items: center; gap: 14px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.team-card:hover { border-color: var(--border2); transform: translateY(-1px); }
+.team-card.is-me { border-color: rgba(124,92,252,0.3); }
+
+.team-avatar {
+  width: 48px; height: 48px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head); font-size: 18px; font-weight: 700;
+  color: white; flex-shrink: 0;
+}
+
+.team-info { flex: 1; overflow: hidden; }
+.team-name { font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.team-email { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.you-badge { background: rgba(124,92,252,0.15); color: var(--accent2); padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+
+.role-select {
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text); padding: 5px 10px; border-radius: 6px;
+  font-size: 13px; cursor: pointer; font-family: var(--font-body); outline: none;
+}
+.role-select:focus { border-color: var(--accent); }
